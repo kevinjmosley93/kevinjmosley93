@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>SDET / QA Automation Engineer &amp; Full-Stack Developer. Navy veteran.</b><br/>
-  5+ years testing front-end and back-end web apps. I find what breaks before customers do.
+  6+ years testing front-end and back-end web apps. I find what breaks before customers do.
 </p>
 
 <p align="center">
